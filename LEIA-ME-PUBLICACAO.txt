@@ -1,0 +1,52 @@
+╔══════════════════════════════════════════════════════════════╗
+║           🚀 BARBERPRO - GUIA RÁPIDO DE PUBLICAÇÃO           ║
+╚══════════════════════════════════════════════════════════════╝
+
+📦 MÉTODO MAIS RÁPIDO - PUBLICAR ONLINE:
+
+1. Acesse: https://railway.app ou https://render.com
+2. Faça login (pode usar conta GitHub)
+3. Crie um novo projeto
+4. Conecte seu repositório GitHub
+5. O serviço fará deploy automático!
+
+   → Você receberá uma URL como: https://seu-app.railway.app
+   → Acesse essa URL de qualquer lugar!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🖥️ PUBLICAR LOCALMENTE (Seu Próprio Servidor):
+
+1. Execute:
+   npm run build
+
+2. Execute:
+   $env:NODE_ENV="production"
+   npm start
+
+3. Acesse: http://localhost:3001
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 DEPOIS DE PUBLICAR:
+
+1. Acesse a URL do seu app
+2. Cadastre-se como PROPRIETÁRIO
+3. Configure sua barbearia
+4. Instale o app no celular (botão nas Configurações)
+5. Compartilhe código de convite com barbeiros
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 ARQUIVOS DE AJUDA:
+
+- COMO-PUBLICAR.md → Guia rápido e simples
+- PUBLICAR.md → Guia completo e detalhado
+- publicar-local.ps1 → Script automatizado
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ RECOMENDAÇÃO: Use Railway ou Render para publicação online
+   (Gratuito e muito fácil de usar!)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

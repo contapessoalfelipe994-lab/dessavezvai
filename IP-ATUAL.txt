@@ -1,0 +1,11 @@
+Para acessar pelo celular:
+
+1. Celular e PC devem estar na MESMA rede WiFi
+
+2. No navegador do celular, acesse:
+   http://SEU_IP_AQUI:3000
+
+3. Para descobrir seu IP, execute:
+   ipconfig | findstr IPv4
+
+OU execute: .\PERMITIR-CELULAR.ps1

@@ -1,0 +1,129 @@
+{
+  "users": [
+    {
+      "id": "u1768247905530",
+      "name": "isabela",
+      "email": "zxp7@gmail.com",
+      "password": "qwerty",
+      "role": "OWNER",
+      "barbershopId": "shop_1768247922674",
+      "commission": 0.5
+    },
+    {
+      "id": "u1768247979786",
+      "name": "felipe",
+      "email": "v8rk@gmail.com",
+      "password": "qwerty",
+      "role": "BARBER",
+      "barbershopId": "shop_1768247922674",
+      "commission": 0.2
+    },
+    {
+      "id": "u1768249458910",
+      "name": "barber",
+      "email": "lq92@gmail.com",
+      "password": "qwerty",
+      "role": "OWNER",
+      "barbershopId": "shop_1768249490426",
+      "commission": 0.5
+    },
+    {
+      "id": "u1768249518256",
+      "name": "dasd",
+      "email": "b3nt@gmail.com",
+      "password": "qwerty",
+      "role": "BARBER",
+      "barbershopId": "shop_1768249490426",
+      "commission": 0.5
+    },
+    {
+      "id": "u1768253531588",
+      "name": "luiz felipe",
+      "email": "luizfelipedssz6@gmail.com",
+      "password": "qwerty",
+      "role": "OWNER",
+      "barbershopId": "shop_1768253543408",
+      "commission": 0.5
+    }
+  ],
+  "shops": [
+    {
+      "name": "isableba",
+      "cep": "81850270",
+      "address": "Rua Expedicionário Gumercindo da Silva, Alto Boqueirão - Curitiba/PR",
+      "whatsapp": "429963456456",
+      "code": "",
+      "logo": "",
+      "id": "shop_1768247922674",
+      "ownerId": "u1768247905530",
+      "inviteCode": "8M695X"
+    },
+    {
+      "name": "bdoads",
+      "cep": "81850270",
+      "address": "Rua Expedicionário Gumercindo da Silva, Alto Boqueirão - Curitiba/PR",
+      "whatsapp": "dasdasd",
+      "pixKey": "gorogldas",
+      "code": "",
+      "logo": "",
+      "id": "shop_1768249490426",
+      "ownerId": "u1768249458910",
+      "inviteCode": "JZ31J"
+    },
+    {
+      "name": "dasd",
+      "cep": "81850270",
+      "address": "Rua Expedicionário Gumercindo da Silva, Alto Boqueirão - Curitiba/PR",
+      "whatsapp": "414234",
+      "pixKey": "luizfelipedssz6@gmail.com",
+      "code": "",
+      "logo": "",
+      "id": "shop_1768253543408",
+      "ownerId": "u1768253531588",
+      "inviteCode": "NU1L4S"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1768247999045",
+      "customerId": "c1768247998457",
+      "barberId": "u1768247979786",
+      "serviceName": "Corte Degradê",
+      "price": 50,
+      "time": "2026-01-12T14:00:00",
+      "status": "PENDING",
+      "paid": true
+    },
+    {
+      "id": "a1768249542781",
+      "customerId": "c1768249542470",
+      "barberId": "u1768249518256",
+      "serviceName": "Corte Degradê",
+      "price": 50,
+      "time": "2026-01-12T14:00:00",
+      "status": "PENDING",
+      "paid": true
+    }
+  ],
+  "customers": [
+    {
+      "id": "c1768247998457",
+      "name": "carlos",
+      "phone": "N/A",
+      "photo": null,
+      "responsibleBarberId": "u1768247979786",
+      "lastVisit": "2026-01-12T19:59:58.457Z",
+      "totalSpent": 0
+    },
+    {
+      "id": "c1768249542470",
+      "name": "dd",
+      "phone": "N/A",
+      "photo": null,
+      "responsibleBarberId": "u1768249518256",
+      "lastVisit": "2026-01-12T20:25:42.470Z",
+      "totalSpent": 0
+    }
+  ],
+  "finances": []
+}

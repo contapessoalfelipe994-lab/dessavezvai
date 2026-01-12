@@ -1,0 +1,52 @@
+╔══════════════════════════════════════════════════════════════╗
+║        📱 LINK DE INSTALAÇÃO DO BARBERPRO                     ║
+╚══════════════════════════════════════════════════════════════╝
+
+🚀 DEPOIS DE PUBLICAR SEU APP:
+
+Seu link de instalação será:
+
+   SUA_URL_BASE/install
+
+Exemplos:
+
+   Render:     https://seu-app.onrender.com/install
+   Railway:    https://seu-app.railway.app/install
+   Vercel:     https://seu-app.vercel.app/install
+   Local:      http://localhost:3000/install
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 COMO USAR:
+
+1. Publique seu app (Render, Railway, etc.)
+2. Copie a URL base fornecida
+3. Adicione "/install" no final
+4. Compartilhe com seus clientes!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ PÁGINA DE INSTALAÇÃO INCLUÍDA:
+
+A página /install já está criada e pronta!
+Inclui instruções para:
+   • Android
+   • iPhone/iPad
+   • Computador
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 DICA:
+
+Crie um QR Code com o link para facilitar!
+Use: https://www.qr-code-generator.com
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 EXEMPLO DE LINK (após publicar):
+
+   https://barberpro.onrender.com/install
+
+Compartilhe este link com seus clientes! ✨
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
